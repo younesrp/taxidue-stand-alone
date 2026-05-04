@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirection Admin Taxi DUE</title>
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#dc2626">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #dc2626, #b91c1c);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            padding: 2rem;
+        }
+        .logo {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        .title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        .subtitle {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        .loader {
+            width: 40px;
+            height: 40px;
+            border: 4px solid rgba(255,255,255,0.3);
+            border-top: 4px solid white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1rem;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🚖</div>
+        <div class="title">Taxi DUE Admin</div>
+        <div class="subtitle">Chargement de l'interface d'administration...</div>
+        <div class="loader"></div>
+    </div>
+    
+    <script>
+        // Rediriger immédiatement vers /admin
+        window.location.replace('/admin?source=pwa');
+        
+        // Si la redirection ne fonctionne pas, afficher un lien manuel
+        setTimeout(() => {
+            document.body.innerHTML = `
+                <div class="container">
+                    <div class="logo">🚖</div>
+                    <div class="title">Taxi DUE Admin</div>
+                    <div class="subtitle">Cliquez ci-dessous pour accéder à l'administration</div>
+                    <a href="/admin?source=pwa" style="
+                        display: inline-block;
+                        background: white;
+                        color: #dc2626;
+                        padding: 1rem 2rem;
+                        border-radius: 2rem;
+                        text-decoration: none;
+                        font-weight: bold;
+                        margin-top: 1rem;
+                    ">
+                        Accéder à l'Admin
+                    </a>
+                </div>
+            `;
+        }, 2000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+/* TaxiUno Carousel Styles - Blue Theme */
+:root {
+    --primary-blue: #0066CC;
+    --dark-grey: #1a1a1a;
+    --light-grey: #f8f9fa;
+    --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.news-carousel__line {
+    background: var(--primary-blue);
+}
+
+.news-card__date {
+    background: var(--primary-blue);
+    box-shadow: 0 4px 10px rgba(0, 102, 204, 0.3);
+}
+
+.news-card__link {
+    color: var(--primary-blue);
+}
+
+.nav-btn:hover {
+    border-color: var(--primary-blue);
+    color: var(--primary-blue);
+    background: rgba(0, 102, 204, 0.05);
+}
+
+.news-carousel__dot--active {
+    background: var(--primary-blue);
+}
+
+/* FAQ Section - Blue Theme for TaxiUno */
+.faq__item:hover {
+    border-color: var(--primary-blue);
+}
+/* Container FAQ */
+.faq {
+    padding: 60px 20px;
+    background-color: var(--color-bg-light, #f8f9fa);
+}
+
+.faq__container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.faq__title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: var(--secondary, #1E293B);
+}
+
+/* Grid System - لإصلاح ظهور العناصر */
+.faq__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+/* Card Style */
+.faq__item {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.faq__item:hover {
+    transform: translateY(-10px);
+}
+
+/* Image Fix - لضمان ظهور الصورة بالكامل */
+.faq__image-container {
+    width: 100%;
+    height: 220px; /* طول ثابت للصور لتبدو متناسقة */
+    overflow: hidden;
+}
+
+.faq__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* لضمان عدم تمدد الصورة بشكل سيء */
+    display: block;
+}
+
+.faq__question {
+    padding: 20px 20px 10px;
+    font-size: 1.1rem;
+    color: var(--primary-blue, #0066CC);
+    line-height: 1.4;
+}
+
+.faq__answer {
+    padding: 0 20px 20px;
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* --- Animations (Pure CSS) --- */
+.anim-pop-in {
+    opacity: 0;
+    animation: popIn 0.6s cubic-bezier(0.17, 0.67, 0.83, 0.67) forwards;
+}
+
+@keyframes popIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.anim-fade-up {
+    animation: fadeUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* التعديل للموبايل */
+@media (max-width: 600px) {
+    .faq__grid {
+        grid-template-columns: 1fr; /* عنصر واحد في كل صف للموبايل */
+    }
+    .faq__image-container {
+        height: 200px;
+    }
+}
+
+/* Dark Mode Overrides for FAQ */
+[data-theme="dark"] .faq {
+    background-color: var(--color-bg) !important;
+}
+
+[data-theme="dark"] .faq__item {
+    background: var(--color-bg-light) !important;
+    border-color: var(--color-border) !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28) !important;
+}
+
+[data-theme="dark"] .faq__item:hover {
+    border-color: var(--primary-blue) !important;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4) !important;
+}
+
+[data-theme="dark"] .faq__title,
+[data-theme="dark"] .faq__question {
+    color: var(--color-text) !important;
+}
+
+[data-theme="dark"] .faq__answer {
+    color: var(--color-text-light) !important;
+}
+
+[data-theme="dark"] .faq__image-container,
+[data-theme="dark"] .faq__image {
+    background-color: #111827 !important;
+}

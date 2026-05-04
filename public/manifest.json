@@ -1,0 +1,57 @@
+{
+  "name": "Taxi DUE Admin",
+  "short_name": "Taxi DUE",
+  "description": "Application d'administration pour Taxi DUE",
+  "start_url": "/admin/due",
+  "display": "standalone",
+  "background_color": "#dc2626",
+  "theme_color": "#dc2626",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/image/image2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/image/image2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/image/image2.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/image/image2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "gcm_sender_id": "607998606467",
+  "scope": "/",
+  "lang": "fr",
+  "prefer_related_applications": false,
+  "categories": [
+    "business",
+    "productivity",
+    "utilities"
+  ],
+  "shortcuts": [
+    {
+      "name": "Voir les réservations",
+      "short_name": "Réservations",
+      "description": "Accéder à la liste des réservations",
+      "url": "/admin/due",
+      "icons": [
+        {
+          "src": "/image/image2.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
